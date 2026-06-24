@@ -1,0 +1,20 @@
+version: '3.8'
+
+# This is an override file for local development
+# To use: docker-compose -f docker/docker-compose.yml -f docker/docker-compose.override.yml up
+
+services:
+  api:
+    volumes:
+      - ../backend:/app
+    environment:
+      - DEBUG=True
+      - SQLALCHEMY_ECHO=False
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  web:
+    volumes:
+      - ../frontend/src:/app/src
+      - ../frontend/public:/app/public
+    environment:
+      - VITE_API_URL=http://localhost:8000/api/v1

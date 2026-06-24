@@ -1,0 +1,8 @@
+# Git configuration for Ticket Boy project
+
+[core]
+    ignoreCase = false
+    safecrlf = true
+
+[commit]
+    template = .gitmessage
