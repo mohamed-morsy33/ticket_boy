@@ -27,15 +27,6 @@ A modern, practical ticketing system similar to Jira, Zendesk, and GLPI. Built w
 - Docker & Docker Compose (recommended)
 - Or: Python 3.11+, Node.js 18+, PostgreSQL 14+
 
-### With Docker (Recommended)
-```bash
-docker-compose -f docker/docker-compose.yml up --build
-```
-
-- Frontend: http://localhost:3000
-- Backend API: http://localhost:8000
-- API Docs: http://localhost:8000/docs
-
 ### Manual Setup
 
 #### Backend
